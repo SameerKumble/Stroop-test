@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stroop Test</title>
+</head>
+<body>
+  <main>
+    <section id="intro" class="card">
+      <h1>Stroop test</h1>
+      <p>Words will appear in colour. Pick the colour of the <b>ink</b>, not the word that is written.</p>
+      <p class="mute">Buttons or keys: <b>R</b> red, <b>G</b> green, <b>B</b> blue, <b>Y</b> yellow. 4 practice trials, then 40 scored trials.</p>
+      <div class="row"><button class="primary" id="start">Start practice</button></div>
+    </section>
+
+    <section id="test" class="card hidden">
+      <div class="bar"><i id="prog"></i></div>
+      <div class="meta"><span id="phase"></span><span id="count"></span></div>
+      <div class="stage" id="stim"></div>
+      <div class="fb" id="fb"></div>
+      <div class="answers" id="answers"></div>
+    </section>
+
+    <section id="results" class="card hidden">
+      <h1>Your results</h1>
+      <p class="mute" id="when"></p>
+      <div class="stats" id="stats"></div>
+      <p id="verdict"></p>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>#</th><th>Word</th><th>Ink</th><th>Type</th><th>Answer</th><th>Time</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="actions" class="hidden">
+      <div class="row">
+        <button class="primary" id="redo">Take the test again</button>
+        <button id="dl">Download screenshot</button>
+        <button id="copy">Copy screenshot</button>
+      </div>
+      <p class="mute" id="shotmsg"></p>
+      <div id="shot"></div>
+    </section>
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
